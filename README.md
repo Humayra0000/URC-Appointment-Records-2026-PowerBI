@@ -10,6 +10,5 @@ Manually tracking appointment records across quality control (QC), confirmation,
 - Microsoft Excel
 
 ## Key Features & Files
-- **`URC_Dashboard_2026.pdf`**: Exported PDF version of the complete dashboard for quick viewing without Power BI login.
 - **`.pbix` file**: Original Power BI Desktop workbook including data model, Power Query steps, and DAX measures.
 
